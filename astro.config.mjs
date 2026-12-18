@@ -8,7 +8,7 @@ import cloudflare from '@astrojs/cloudflare';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://example.com',
+  site: 'https://lambroskarkazis.com',
   integrations: [mdx(), sitemap()],
   // The site is fully static: resize images with sharp at build time (as before)
   // rather than Cloudflare Images, and don't provision a KV store for sessions.
