@@ -10,5 +10,8 @@ import cloudflare from '@astrojs/cloudflare';
 export default defineConfig({
   site: 'https://example.com',
   integrations: [mdx(), sitemap()],
-  adapter: cloudflare(),
+  // The site is fully static: resize images with sharp at build time (as before)
+  // rather than Cloudflare Images, and don't provision a KV store for sessions.
+  adapter: cloudflare({ imageService: 'compile' }),
+  session: false,
 });
