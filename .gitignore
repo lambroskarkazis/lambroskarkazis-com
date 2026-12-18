@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # vscode config file
 *.code-workspace
+
+# wrangler local state
+.wrangler/
