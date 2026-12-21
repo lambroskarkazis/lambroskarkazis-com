@@ -2,7 +2,7 @@
 title: 'Sulzer Regional'
 description: ''
 pubDate: 'June 2 2026'
-heroImage: '../../assets/budlong_woods.jpg'
+heroImage: '../../assets/sulzer_regional.jpg'
 cplId: 16
 ---
 
