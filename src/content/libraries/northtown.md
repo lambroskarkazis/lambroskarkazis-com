@@ -2,7 +2,7 @@
 title: 'Sulzer Regional'
 description: 'One of the Big Fish'
 pubDate: 'June 2 2026'
-heroImage: '../../assets/northown.jpg'
+heroImage: '../../assets/northtown.jpg'
 cplId: 56
 ---
 
