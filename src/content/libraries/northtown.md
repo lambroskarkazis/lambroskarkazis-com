@@ -2,8 +2,8 @@
 title: 'Sulzer Regional'
 description: 'One of the Big Fish'
 pubDate: 'June 2 2026'
-heroImage: '../../assets/sulzer_regional.jpg'
-cplId: 67
+heroImage: '../../assets/northown.jpg'
+cplId: 56
 ---
 
 After [Budlong Woods](/libraries/budlong_woods), I made my last stop of the day at Sulzer Regional.
